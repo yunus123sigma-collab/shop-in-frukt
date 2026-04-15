@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ffc791",
+                        "primary-fixed": "#9df197",
+                        "tertiary-container": "#ff972e",
+                        "surface-container": "#e7e8e8",
+                        "on-background": "#2d2f2f",
+                        "surface-container-high": "#e1e3e3",
+                        "on-secondary": "#fff0e5",
+                        "inverse-surface": "#0c0f0f",
+                        "on-surface": "#2d2f2f",
+                        "surface-container-highest": "#dbdddd",
+                        "tertiary": "#8b4b00",
+                        "surface-variant": "#dbdddd",
+                        "on-tertiary": "#fff0e6",
+                        "primary-container": "#9df197",
+                        "on-tertiary-fixed": "#291200",
+                        "on-secondary-container": "#6a3c00",
+                        "background": "#f6f6f6",
+                        "primary-dim": "#025d16",
+                        "on-secondary-fixed": "#4f2c00",
+                        "error": "#b02500",
+                        "surface-bright": "#f6f6f6",
+                        "outline-variant": "#acadad",
+                        "secondary-dim": "#764400",
+                        "outline": "#767777",
+                        "on-error-container": "#520c00",
+                        "error-dim": "#b92902",
+                        "tertiary-fixed-dim": "#f38800",
+                        "secondary-container": "#ffc791",
+                        "primary-fixed-dim": "#90e28a",
+                        "on-secondary-fixed-variant": "#774400",
+                        "surface": "#f6f6f6",
+                        "secondary": "#874e00",
+                        "inverse-primary": "#9df197",
+                        "inverse-on-surface": "#9c9d9d",
+                        "tertiary-dim": "#7a4100",
+                        "on-error": "#ffefec",
+                        "on-primary": "#d1ffc8",
+                        "tertiary-fixed": "#ff972e",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#176a21",
+                        "on-primary-fixed-variant": "#12661e",
+                        "on-primary-container": "#005c15",
+                        "secondary-fixed-dim": "#ffb467",
+                        "on-surface-variant": "#5a5c5c",
+                        "error-container": "#f95630",
+                        "surface-dim": "#d3d5d5",
+                        "surface-tint": "#176a21",
+                        "on-primary-fixed": "#00460e",
+                        "surface-container-low": "#f0f1f1",
+                        "on-tertiary-fixed-variant": "#592e00",
+                        "on-tertiary-container": "#4d2700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f6f6f6;
+            color: #2d2f2f;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="bg-neutral-50/80 dark:bg-neutral-950/80 backdrop-blur-xl docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="hover:bg-neutral-200/50 dark:hover:bg-neutral-800/50 rounded-full transition-all duration-200 p-2 active:scale-95 ease-in-out cursor-pointer">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400" data-icon="menu">menu</span>
+</div>
+<span class="text-2xl font-black text-green-800 dark:text-green-400 font-plusJakartaSans tracking-tight">Greenhouse</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-neutral-500 dark:text-neutral-400 font-plusJakartaSans font-medium" href="./index.html">Главная</a>
+<a class="text-green-900 dark:text-green-100 font-bold font-plusJakartaSans" href="#">Овощи</a>
+<a class="text-neutral-500 dark:text-neutral-400 font-plusJakartaSans font-medium" href="#">Фрукты</a>
+</div>
+<div class="hover:bg-neutral-200/50 dark:hover:bg-neutral-800/50 rounded-full transition-all duration-200 p-2 active:scale-95 ease-in-out cursor-pointer relative">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400" data-icon="shopping_basket">shopping_basket</span>
+<span class="absolute top-1 right-1 bg-tertiary text-on-tertiary text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 md:px-8 py-8">
+<!-- Hero Header Asymmetric Layout -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16 items-center">
+<div class="md:col-span-7">
+<nav class="flex items-center gap-2 mb-4 text-on-surface-variant text-sm font-label">
+<span>Каталог</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Овощи</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-bold">Томаты</span>
+</nav>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter leading-none mb-6">
+                    Солнечные <span class="text-primary italic">томаты</span> прямо с грядки
+                </h1>
+<p class="text-lg text-on-surface-variant max-w-xl mb-8 leading-relaxed">
+                    От сладких черри до мясистых бифштексов. Мы отобрали лучшие сорта, выращенные в идеальных условиях нашего цифрового тепличного комплекса.
+                </p>
+<div class="flex flex-wrap gap-3">
+<span class="bg-primary-container text-on-primary-container px-6 py-3 rounded-full font-bold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">filter_alt</span> Фильтры
+                    </span>
+<span class="bg-surface-container-high px-6 py-3 rounded-full font-semibold text-sm">Сортировать: Популярные</span>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-square bg-primary-container rounded-xl overflow-hidden relative rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Fresh tomatoes" class="w-full h-full object-cover" data-alt="Close-up of vibrant red heirloom tomatoes on a rustic wooden table with soft natural sunlight and water droplets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCKYZHelpARC4OAkDOy6WEdJ_UVi98iXixHfFHz4QLbu35pj0S1WCOand08RE7VA2EXS4ULObOUUF-93HiQ0XYnV5viSORxJKuhaIhgkWKLgdNR9HXY9d09y3FXiLsANhVpDuAF7T9Vm_Ta0QAvlOXzDukgXjfFqW4H5SJDl_cdX-4T3NUKShPA1GZSV6QN3YEZuotSMurz1k9xTTyTFXYRng-bmG0i9xX8XKUhZCmnQLTDtPsLd3r-J9jwRp2Yu4HC0dw6D5faQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-secondary-container p-6 rounded-lg shadow-xl -rotate-6 hidden md:block">
+<div class="text-on-secondary-container font-headline font-bold text-2xl">100% Organic</div>
+<div class="text-on-secondary-container/80 text-sm font-medium">Сертифицировано</div>
+</div>
+</div>
+</section>
+<!-- Category Bento Grid -->
+<section class="mb-20">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-bold mb-2">Наши коллекции</h2>
+<p class="text-on-surface-variant">Выберите сорт по вкусу и назначению</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- Large Feature Card -->
+<div class="md:col-span-2 lg:row-span-2 bg-surface-container-lowest rounded-lg p-8 flex flex-col justify-between group cursor-pointer hover:shadow-2xl transition-all duration-500 overflow-hidden relative">
+<div class="relative z-10">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold font-label uppercase tracking-widest mb-4 inline-block">Хит сезона</span>
+<h3 class="text-4xl font-bold mb-4">Бифштекс-томаты</h3>
+<p class="text-on-surface-variant max-w-xs mb-8">Идеальны для сочных бургеров и классических салатов с моцареллой.</p>
+<div class="text-secondary font-headline text-3xl font-bold">от 450₽ <span class="text-sm text-on-surface-variant font-normal">/кг</span></div>
+</div>
+<div class="absolute right-0 bottom-0 w-2/3 transform group-hover:scale-110 transition-transform duration-700">
+<img alt="Beefsteak Tomato" class="w-full h-full object-contain" data-alt="A massive, deep red ribbed beefsteak tomato isolated on a soft neutral background, artistic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXabJKgEBk62UgdHK_Upo5Ypc_YxJvygmes4w4l6QGLna56KD51KKVIHjqZlVn88Q2Mx2sdwDb_n8R1DOWgY1o0JHUPAM9sjuABb48gNDgdkBHBhfv4HEJPws7YeBv9FTZmb_RYIhWXWpipw3oru4hDA1-fDeTPCLZSv5Pjy3Z3dficmTlkQMV0xFW6TSAQFOBamfxMqJMoGFN1UuqTpIuMqBua9MWrdVb22aYYbuxMILlb_Tr9Atofn3T-nvxl51shSr5ihSIxA"/>
+</div>
+<div class="mt-auto relative z-10">
+<button class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center group-hover:w-32 transition-all duration-300 overflow-hidden">
+<span class="material-symbols-outlined">add</span>
+<span class="ml-2 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity font-bold">В корзину</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-low rounded-lg p-6 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-white">
+<img alt="Cherry Tomatoes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bunch of small cherry tomatoes still on the green vine, vibrant red skin, macro photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU9MAT5lwsPJ8H6rlkkoC_y32yB6fwrXMH0LpSMUphoWf5sY3zLu_MxfxZYNUp1f4Rxq98Nw2-Mh77n1i_EBt0IpkvAfCtQByPBJ3AbeZHtClR1XqrK4DwJHX1WVB7K6clcy4gTZNPOSvwu_-G5Nz5Eyt32-mG7ikeo2R-pLsWzP5lxrWwhJ5stYBPbiBbPnJlxvHdTl3QehhEKkkX87o4AqxZ3Q2h8Pw8kIm39Umw74TSfjICEsH5cZvBNBtJhEfc5mM9M4Lt_A"/>
+</div>
+<h3 class="text-xl font-bold mb-1">Томаты Черри</h3>
+<p class="text-sm text-on-surface-variant mb-4">Сладкие как конфеты, идеальны для закусок</p>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-bold text-xl">280₽</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-low rounded-lg p-6 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-white">
+<img alt="Yellow Tomatoes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sun-yellow medium sized tomatoes arranged neatly on a white surface, bright airy lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiwFEgiLyCs0XMZsRCejW5PacC4AlHpBqs2pQ6bKIhmnaNMFpDTX01UOFzCGrJn1KMEMDXL5iaAIFeejyHblJNFdYOrw1w8R0Z1nRErSRo0Z5gAqsbl2gVTIM_7Jit_m5ezI7mV70QaxiasdFN58o-CsAfsfQipcskILAgnDO6E1TjUfJDlYCOceO7YnX9KFEqZgFyuc71pRastjt1VrUhAE4bDwD0dGqYKWy3J090gTcAo8rfBo6OjFt3kdaLDn33u2l1pfagXQ"/>
+</div>
+<h3 class="text-xl font-bold mb-1">Желтый Сливка</h3>
+<p class="text-sm text-on-surface-variant mb-4">Мягкий вкус с фруктовыми нотками</p>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-bold text-xl">320₽</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface-container-low rounded-lg p-6 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-white">
+<img alt="Black Tomatoes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Dark purple and black Kumato tomatoes, exotic look, smooth skin, moody professional food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB635BQmo8e5FZ0RE_LhSc9GUIk1wMtpVy6CCacgdSlAiW9ZICKzcsaij8kIKTGv-_EHddtMNoOD0O9D-YaxKtIbY1qeRsZ8WekfXbeF475oimR-K51leM3sxzSWgHEdAr3bO9XAAeiUa941OyPi0mxpvF0trhS89086FUZxcPNLijDd3FZe6Vvf-gIp6pw3Mf1wI-E5oZLSJr7eEiRzA3kfzxjELXUQp6kMNgj_EaqrQTHbo8_jia8QuzIF_DOYwsVoQMmcbQRwA"/>
+</div>
+<h3 class="text-xl font-bold mb-1">Кумато</h3>
+<p class="text-sm text-on-surface-variant mb-4">Экзотический вкус и необычный цвет</p>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-bold text-xl">410₽</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="bg-surface-container-low rounded-lg p-6 group hover:bg-surface-container-lowest transition-colors duration-300">
+<div class="aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-white">
+<img alt="Plum Tomatoes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Oblong plum tomatoes in a wooden crate, rich red color, farmer market style lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqmDkjv0Zsqw3uKuMoLqQ4cclK1mTESqOYoeb_FOiYDOEcJM_z-npaCICQm0xCjUIwB9GBHd-HEzsexxXToqgLmqEhUqkJez73ymht3h1txRwoxMTgpE68rFmsJQRAS9ZNM-58ObUCl_V54yRN7VI8NSnCazRffcPjxZ4x3IDu-Tk_ZDT9McZ8R6XN2iU0--SVcZ9WbHKoZOJ419AP6u6Q_XWFc-A_r2EaShea8XCK9kULvvN7m_ac_m7wWZheMV7ONMl-qj5itw"/>
+</div>
+<h3 class="text-xl font-bold mb-1">Сливовидные</h3>
+<p class="text-sm text-on-surface-variant mb-4">Лучший выбор для домашнего соуса</p>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-bold text-xl">190₽</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshness Insight -->
+<section class="bg-primary-container rounded-xl p-12 mb-20 flex flex-col md:flex-row items-center gap-12 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="flex-1 relative z-10">
+<span class="bg-primary text-on-primary px-4 py-1 rounded-full text-xs font-bold mb-6 inline-block">Digital Greenhouse Insight</span>
+<h2 class="text-4xl font-extrabold text-on-primary-container mb-6 leading-tight">Как мы добиваемся такой сладости?</h2>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary font-bold">wb_sunny</span>
+<p class="text-on-primary-container/80"><strong class="text-on-primary-container">Световой режим:</strong> Мы имитируем средиземноморское солнце 14 часов в сутки.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary font-bold">water_drop</span>
+<p class="text-on-primary-container/80"><strong class="text-on-primary-container">Умный полив:</strong> Каждое растение получает питание точно по графику.</p>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full relative z-10">
+<div class="bg-surface-container-lowest rounded-lg p-2 shadow-2xl">
+<img alt="Greenhouse tech" class="w-full h-64 object-cover rounded-DEFAULT" data-alt="Modern indoor vertical farm with hydroponic system and purple LED grow lights, futuristic agriculture aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuU04oEbRwvdRM5m3p-KjZtROvvSgqdPjpUs60drqS1zVfhzOTgVNMskamw0NyyEi7x3GEkl6KuxLaYl0CDA2Z-yCXkNz7OvOh4vXjkqBsyEZHwwuQZclQ4nY2rUfI2Vr3C-QZwLMOp3cE_gzYo6wD5p0k7gNhMYafQ6uiS0CxVsTWQkWG73WFXcCYYlBh26Da9B9FDo_odE3nLupi0ALwLj1XDqNc9_m1qStIUBqmCzxs2G2Ib4Un5IRoidpES8F2F4j_leliEA"/>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-neutral-50/90 dark:bg-neutral-950/90 backdrop-blur-2xl shadow-[0_-4px_40px_rgba(0,0,0,0.06)] rounded-t-[2.5rem] md:hidden">
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-500 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+<span class="font-beVietnamPro text-[10px] font-semibold uppercase tracking-wider mt-1">Fresh</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-900 dark:text-green-100 rounded-full px-5 py-2 scale-110">
+<span class="material-symbols-outlined" data-icon="agriculture">agriculture</span>
+<span class="font-beVietnamPro text-[10px] font-semibold uppercase tracking-wider mt-1">Harvest</span>
+</div>
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-500 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-beVietnamPro text-[10px] font-semibold uppercase tracking-wider mt-1">Cart</span>
+</div>
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-500 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-beVietnamPro text-[10px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</div>
+</nav>
+<!-- NavigationDrawer (Desktop Only Hidden by default, can be toggled) -->
+<aside class="hidden lg:fixed left-0 top-0 h-full w-72 bg-neutral-50 dark:bg-neutral-950 p-6 flex-col shadow-none z-[60] -translate-x-full">
+<div class="text-xl font-bold text-green-800 dark:text-green-400 font-plusJakartaSans mb-10">The Digital Greenhouse</div>
+<div class="flex flex-col gap-2">
+<div class="bg-green-50 dark:bg-green-900/20 text-green-800 dark:text-green-400 rounded-full px-4 py-3 flex items-center gap-3 font-medium">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+<span>Leafy Greens</span>
+</div>
+<div class="text-neutral-600 dark:text-neutral-400 px-4 py-3 flex items-center gap-3 font-medium hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="nutrition">nutrition</span>
+<span>Vine Tomatoes</span>
+</div>
+<div class="text-neutral-600 dark:text-neutral-400 px-4 py-3 flex items-center gap-3 font-medium hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="psychology_alt">psychology_alt</span>
+<span>Root Veggies</span>
+</div>
+</div>
+</aside>
+</body></html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#a93802",
+                        "secondary": "#006d43",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#424654",
+                        "surface-dim": "#d9d9e4",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#0056d2",
+                        "secondary-fixed": "#78fbb6",
+                        "outline": "#737785",
+                        "secondary-container": "#75f8b3",
+                        "inverse-on-surface": "#f0f0fb",
+                        "outline-variant": "#c3c6d6",
+                        "on-background": "#191b23",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2e3038",
+                        "on-secondary-fixed-variant": "#005232",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f2f3fe",
+                        "background": "#faf8ff",
+                        "inverse-primary": "#b2c5ff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e1e2ec",
+                        "surface-bright": "#faf8ff",
+                        "on-tertiary-container": "#ffcebd",
+                        "tertiary": "#822800",
+                        "primary": "#0040a1",
+                        "surface-container": "#ededf8",
+                        "primary-fixed": "#dae2ff",
+                        "on-tertiary-fixed": "#380d00",
+                        "on-secondary-container": "#007147",
+                        "on-primary-fixed-variant": "#0040a1",
+                        "secondary-fixed-dim": "#59de9b",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "surface-tint": "#0056d2",
+                        "surface": "#faf8ff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "on-primary-fixed": "#001847",
+                        "surface-variant": "#e1e2ec",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e7f2",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "on-surface": "#191b23",
+                        "on-secondary-fixed": "#002111",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-primary-container": "#ccd8ff",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-700 dark:text-blue-400">eco</span>
+<a href="./index.html" class="text-xl font-bold text-blue-800 dark:text-blue-200 font-manrope tracking-tight">The Greenhouse</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">search</span>
+</button>
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-blue-700 dark:text-blue-400">shopping_basket</span>
+</button>
+</div>
+</div>
+</header>
+<main class="px-6 pt-8 max-w-screen-xl mx-auto">
+<!-- Hero Section / Header -->
+<div class="mb-10">
+<span class="text-secondary font-semibold tracking-wider text-xs uppercase mb-2 block">Категория</span>
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface mb-4">Свежая Зелень</h1>
+<p class="text-on-surface-variant max-w-md leading-relaxed">Органически выращенная зелень, собранная сегодня утром для вашего стола.</p>
+</div>
+<!-- Product Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Spinach Card (Asymmetric Layout Focus) -->
+<div class="group relative bg-surface-container-lowest rounded-[2rem] overflow-hidden flex flex-col md:flex-row shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full md:w-1/2 h-64 md:h-auto relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of vibrant organic baby spinach leaves with water droplets, soft morning light, fresh garden setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBam_EZBrxeOHSLkxQs-9SrdonpmiRIQ0QK81DY0s2V9A7S2ym0BhuBQWnz3KC5fPRvuhb2pUd0NeDhuzIQfaDanBZJaidm-jAC7OfEgs9OEQDvGy1AFxcgt1ENMQtaP4niM16IFJgeQXfzVbtcMBLKZOhpSVl18AU2wErUBltANsOWeABSXfYuasdd8klIbsefczebeZdwVY4GalLlcv-47XJJ2YSeHHCFVbOxXBdsHxSjyEqOR3VjEjB9zMUZX_mGrhqKOdN0zQ"/>
+<div class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full text-xs font-bold">Хит продаж</div>
+</div>
+<div class="p-8 flex flex-col justify-between flex-1">
+<div>
+<h3 class="text-2xl font-bold mb-2">Шпинат свежий</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Молодые листья шпината, богатые железом и витаминами. Идеально для смузи.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-2xl font-bold text-primary">189 ₽</span>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+<span class="font-semibold">В корзину</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Basil Card -->
+<div class="group relative bg-surface-container-low rounded-[2.5rem] p-6 shadow-sm">
+<div class="aspect-square rounded-[2rem] overflow-hidden mb-6 bg-white">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Fresh aromatic green basil bunch in a simple ceramic pot, bright kitchen window background with soft bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnxaLTepQg9fVjHD7XbIJeVS0HXgTlpOeTx8Ts_AMBG43-ql6erAVLvXuApbpcSmfP6wBtN5baOjvmaiatqm06A06sb-PWvxJt8RELMvNwAmkF6v8gjef_OL7JLxJBEnbvqmszb_6DFA-bO_lG5F-dm1aggyA9q5i605tbdi4VtnZ9_6I-P7vFRQnj_7CTEIrBHDxgrC1fznRSYgI3xg7dRiN8nzlbme7pQD77bZ0LKtWQGi4AW7d5rBFiRqsWvh2XdqU0Dnes-Q"/>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Базилик зеленый</h3>
+<span class="text-secondary text-sm font-medium italic">Аромат Прованса</span>
+</div>
+<span class="text-xl font-bold text-on-surface">145 ₽</span>
+</div>
+<button class="w-full bg-white text-secondary outline-variant border border-opacity-10 py-4 rounded-full font-bold flex items-center justify-center gap-2 hover:bg-secondary-container hover:text-on-secondary-container transition-all">
+<span class="material-symbols-outlined">add</span>
+<span>Добавить</span>
+</button>
+</div>
+</div>
+<!-- Romaine Lettuce Card -->
+<div class="group relative bg-surface-container-low rounded-[2.5rem] p-6 shadow-sm">
+<div class="aspect-square rounded-[2rem] overflow-hidden mb-6 bg-white">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Whole head of crisp Romaine lettuce on a light marble surface, bright natural lighting showing texture of leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs8C9-6Q9Uns-3uLYxWaI41sLUhGjYAevTe22RMCfT7_yDcs7T49N3awlSJgmcZZgHhQYXQbWwY3lzqqvAp1mZAgAT0Df4GVegrFmmlerLFcW-05ygOUAsEF3hmywkNGckzB-WBctVxZfusipLfF_X-m3em7IjmJ1WaVp11H6M5UoFkDWikIag5C9SNFoW-DWX7vG_56FCDsQlxIZLbQiU3qTBGuSwP5s_6qWuecekJ71D_mYIQSTq2v-vceDzhXLJ2-AJE74DWg"/>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Салат Романо</h3>
+<span class="text-secondary text-sm font-medium italic">Для салата Цезарь</span>
+</div>
+<span class="text-xl font-bold text-on-surface">210 ₽</span>
+</div>
+<button class="w-full bg-white text-secondary outline-variant border border-opacity-10 py-4 rounded-full font-bold flex items-center justify-center gap-2 hover:bg-secondary-container hover:text-on-secondary-container transition-all">
+<span class="material-symbols-outlined">add</span>
+<span>Добавить</span>
+</button>
+</div>
+</div>
+<!-- Arugula Card (Asymmetric Layout Focus) -->
+<div class="group relative bg-surface-container-highest rounded-[2rem] overflow-hidden flex flex-col md:flex-row-reverse shadow-sm">
+<div class="w-full md:w-1/2 h-64 md:h-auto relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Heap of fresh arugula leaves on a dark wooden board, dramatic lighting highlighting the peppery texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBD0nS9pQbVkd5Wy-GECJ3Y9VpEjCn6wtxRamBw_ZCfvo2TvMyCeHqVYTuAKzCVpDQLQrDH9qeKGyRxJrck3T6l3KNOGe7WaNj0k5RVmC4YbkLaD8TKlBTUbB30z8LNnSNnjPKUVjWnAVKSvOwYVKBPAY9x2labOVlf3nCdfN035XlmuSKGpqsGnWCgV6FcxVxQGk0wgImYOtMv2MwpLikPEkAEhEvg92T6lYigelE8lzrhhZGRAbfR0VOPG2LuK8oD-EmP8s78w"/>
+</div>
+<div class="p-8 flex flex-col justify-between flex-1">
+<div>
+<h3 class="text-2xl font-bold mb-2">Руккола дикая</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Пикантный, ореховый вкус. Идеальный компаньон для бальзамического крема.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-2xl font-bold text-primary">195 ₽</span>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+<span class="font-semibold">В корзину</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Section (Editorial Feel) -->
+<section class="mt-16 mb-24 bg-secondary-container/20 rounded-[3rem] p-10 relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl font-bold text-on-secondary-container mb-4">Набор «Зеленый детокс»</h2>
+<p class="text-on-secondary-container/80 max-w-sm mb-8">Сет из всех видов нашей зелени со скидкой 15% для вашего здоровья.</p>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-full font-bold shadow-lg shadow-secondary/20 active:scale-95 transition-transform">Узнать больше</button>
+</div>
+<!-- Decorative Icon -->
+<span class="material-symbols-outlined absolute -bottom-8 -right-8 text-[12rem] text-secondary opacity-10 rotate-12 select-none">eco</span>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)] rounded-t-[2rem]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-600 dark:hover:text-blue-400 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-manrope text-[11px] font-medium tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-900/30 rounded-full px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-manrope text-[11px] font-medium tracking-wide">Browse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-600 dark:hover:text-blue-400 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-manrope text-[11px] font-medium tracking-wide">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-600 dark:hover:text-blue-400 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-manrope text-[11px] font-medium tracking-wide">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam_Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-container": "#005c15",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-fixed-variant": "#592e00",
+                "on-secondary-fixed-variant": "#774400",
+                "on-primary-fixed-variant": "#12661e",
+                "on-tertiary": "#fff0e6",
+                "on-surface-variant": "#5a5c5c",
+                "inverse-on-surface": "#9c9d9d",
+                "on-secondary-container": "#6a3c00",
+                "tertiary-fixed": "#ff972e",
+                "secondary-fixed-dim": "#ffb467",
+                "secondary-fixed": "#ffc791",
+                "tertiary-fixed-dim": "#f38800",
+                "on-error-container": "#520c00",
+                "error-dim": "#b92902",
+                "on-error": "#ffefec",
+                "surface-container-high": "#e1e3e3",
+                "primary-dim": "#025d16",
+                "primary-container": "#9df197",
+                "surface-dim": "#d3d5d5",
+                "tertiary": "#8b4b00",
+                "secondary": "#874e00",
+                "on-surface": "#2d2f2f",
+                "outline-variant": "#acadad",
+                "surface-variant": "#dbdddd",
+                "outline": "#767777",
+                "surface-container-low": "#f0f1f1",
+                "primary": "#176a21",
+                "surface-tint": "#176a21",
+                "surface-container-highest": "#dbdddd",
+                "secondary-container": "#ffc791",
+                "secondary-dim": "#764400",
+                "on-secondary": "#fff0e5",
+                "primary-fixed-dim": "#90e28a",
+                "background": "#f6f6f6",
+                "on-secondary-fixed": "#4f2c00",
+                "error": "#b02500",
+                "tertiary-dim": "#7a4100",
+                "surface-container": "#e7e8e8",
+                "on-background": "#2d2f2f",
+                "surface-bright": "#f6f6f6",
+                "inverse-surface": "#0c0f0f",
+                "error-container": "#f95630",
+                "on-tertiary-fixed": "#291200",
+                "tertiary-container": "#ff972e",
+                "inverse-primary": "#9df197",
+                "on-primary": "#d1ffc8",
+                "on-tertiary-container": "#4d2700",
+                "surface": "#f6f6f6",
+                "primary-fixed": "#9df197",
+                "on-primary-fixed": "#00460e"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Be Vietnam Pro"],
+                "label": ["Plus Jakarta Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl rounded-b-[2rem] shadow-sm shadow-black/5">
+<div class="flex items-center gap-4">
+<button class="p-2 text-green-800 dark:text-green-400 hover:bg-stone-200/50 dark:hover:bg-stone-700/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-2xl font-black text-green-800 dark:text-green-400 tracking-tight font-['Plus_Jakarta_Sans']">The Greenhouse</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-green-800 dark:text-green-400 hover:bg-stone-200/50 dark:hover:bg-stone-700/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">shopping_basket</span>
+</button>
+</div>
+</header>
+<main class="pt-28 px-6 max-w-7xl mx-auto">
+<!-- Category Hero -->
+<section class="relative mb-12 rounded-xl overflow-hidden min-h-[300px] flex items-end p-8 md:p-12">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover" data-alt="Cinematic wide shot of fresh diverse organic vegetables on a rustic wooden table with soft sunbeams streaming through leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxBKVCeyBayd6BCfYuMuSSRzNKI_9F3lGPGCphj3-2xXGOpi5DPObjX3WX2DIKylodANGzrfqfwGA9PPtNw8IWFPVD3qaFciv6juCLsShrm80myAFsN2P47097qBKXAEl5jsmkkCQ8PDvyIr-WZge9hKSJHtLPr7XmjQhz95I0-5bDKNQ0OwTV0t9-8-3S6n85XxdHbmek7Im3A7j8ypoPVkFQXO7zng4uALuOvGqYXhaW0oU-OovK_dWiK7BYEEFOi0yXw83ixg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-2xl">
+<span class="inline-block px-4 py-1.5 bg-tertiary-container text-on-tertiary-container rounded-full text-sm font-semibold mb-4 tracking-wide">УРОЖАЙ ЭТОЙ НЕДЕЛИ</span>
+<h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-4">Свежие Овощи</h1>
+<p class="text-stone-200 text-lg md:text-xl font-medium max-w-md">Органически выращенные продукты, собранные прямо с грядки сегодня утром.</p>
+</div>
+</section>
+<!-- Filters & Sort -->
+<div class="flex flex-col md:flex-row gap-6 mb-12 items-start md:items-center justify-between">
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2.5 bg-primary text-on-primary rounded-full font-semibold flex items-center gap-2 shadow-lg shadow-primary/20 transition-all hover:scale-105">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>Все овощи</span>
+</button>
+<a href="./zelen.html">Зелень</a>
+<a href="./morkov.html">Морковки</a>
+<a href="./tomat.html">Томаты</a>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-3 px-5 py-2.5 bg-surface-container-lowest rounded-full shadow-sm text-on-surface font-medium border border-outline-variant/10">
+<span>Сортировать по: Популярности</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Product Grid - Bento Style -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up of vibrant cherry tomatoes on the vine with water droplets, soft bright studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnpsV8BnY3JSyryIytbF98NPEEwcqyV3qkOwJ5UALdc89z7cISS2UULVqXh4D-9umD2fLPqxcQvgA9m6c6abz0rDpYsDlAPdovLrcP_MeV4rxl50poFuRWwp17TDDSMV-U_pMe7ZA7uBEq60dV_GAq0ysi4cfPxMEgT--zj5p9099_rZcG8djmDJzfLmZpFTTuDj9yD1-FCY4GnI-LYsdnCIn7vQZyaXEIZQphsH-jbX1ePgfBzJ41Egzt_0yvxOOMhZ0ebwK97g"/>
+<div class="absolute top-3 left-3 flex flex-col gap-2">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Органик</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Томаты Черри</h3>
+<p class="text-on-surface-variant text-sm mb-4">Сладкие, с медовой ноткой</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">245 ₽</span>
+<span class="text-outline text-xs">за 500г</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 (Highlight Card - Wider) -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1 lg:col-span-2 sm:col-span-2">
+<div class="relative h-64 rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Beautifully arranged baby carrots of different colors on a clean grey background, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtY9INMo_mxqb7naFPdeTIjf1KjwVfuErYBzRip1AHEGgrQObFwq4K5bWmJ9Pmn-Hl9U-v384D3Ty7isPunZ_FEnVXcSf2ia2tYo4dE9INM7gaDj0eAtICa0ac3B_X2vBk2nupgvPQSJmZ1yrNkS3-WxQ77AVfViRgZh9h80NxxSqqCqw1Z7ZjEa8Vd6IF3oZx4YMjzoaBSBcdn8KjGmqp4I0zpswkJowhp33CnaggQ-_m418CssxP7H3bHHjSuSzIETdDZR-mBQ"/>
+<div class="absolute top-3 left-3">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Спецпредложение</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h3 class="text-2xl font-extrabold text-on-surface">Микс беби-моркови</h3>
+<p class="text-on-surface-variant text-base mt-1 max-w-sm">Разноцветные хрустящие сорта, богатые витаминами и антиоксидантами.</p>
+</div>
+<div class="flex items-center gap-4 shrink-0">
+<div class="flex flex-col items-end">
+<span class="text-secondary text-3xl font-black">310 ₽</span>
+<span class="text-outline text-xs">за 1 кг</span>
+</div>
+<button class="px-6 py-3 rounded-full bg-secondary-container text-on-secondary-container font-bold flex items-center gap-2 transition-all hover:bg-secondary-fixed shadow-md">
+<span class="material-symbols-outlined">add</span>
+<span>В корзину</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Fresh crisp lettuce leaves in a wooden crate, focus on the texture of the leaves, soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzRHQqcSsm8XBx_bkLnhi53n5pNDF_L2v9DPGByvl0db_OJJRA86lEOPL8nZlpckKVw2gm_9P-2ZgL7mp4qggc2DUBQrk65wPmIs1DZi5Ho2tHCtpjMMLWi-_19Ah8yMf5w-FxgF-BkY7ZDyLg-mkxpF8lgu5hCFkgU6D6a8qI1AD97gZGhKxLQozg-lvufjbOBj31b19h_NTZaJCcPzUBvMXKTgYEps52Bfg2Kmzpr5nay7-aasUfOonSX99RXa2gx5X42f19nQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Салат Романо</h3>
+<p class="text-on-surface-variant text-sm mb-4">Идеален для Цезаря</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">185 ₽</span>
+<span class="text-outline text-xs">за шт</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up of fresh purple asparagus stalks on a clean marble surface, elegant presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB29ua2yW-9EQ547E1jnXhQACD3azpJ944LwVO1pUQypFKold8VpdV-sMOuvtbm-YEBGXhhkJjp9Re10hbgLwm9vfvJATCoZNp3yKUUEOPCwI_5xy7EOxm66CXjTQTD62iCoa_R4iXeWjrBvu0XfnWXQtl8b8fdxbQagdcL-cWG4kk3yUBuO6kCO4fE4U6ndpKdoh9xrj1jPzz-JIKb2hpde_jDp0uU2QaelduX5Zypjlx4tgsk98t2Q_oxDOIaW2yK4zG2DTsh2g"/>
+<div class="absolute top-3 left-3">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Редкий сорт</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Спаржа Пурпурная</h3>
+<p class="text-on-surface-variant text-sm mb-4">Премиальный деликатес</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">590 ₽</span>
+<span class="text-outline text-xs">за пучок</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up of fresh ginger roots and garlic bulbs on dark slate background, dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDszgQ74IEv6s-acVECWEEp54-w8vDSoHkG_jcW6WJu_GJ4SDMwgwZbsz0k4vPTaEX0DRqXEXfvjP_J4P9fKF1H30UMMOiKnDl2U2nfDD_JUXare9xlGHVZi92PcH1izdQJWmbm5pXzrG3eMTKEcbKaJoBlAPygdABokSfwLXQbHLUoH58Z4ysXy3KLuG-1vz0S3Ib4A78o7IWLr8NRI_3YMf0K-xvyYyndhRZx_4cv12AB5nW7v6ybPBa8PrCTESLjmG6ec9rfw"/>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Корень Имбиря</h3>
+<p class="text-on-surface-variant text-sm mb-4">Пряный и бодрящий</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">120 ₽</span>
+<span class="text-outline text-xs">за 100г</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1 lg:col-span-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Fresh green bell peppers with shiny skin and water droplets, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDcPnhqe37GE4jSllCecFQdsmXdonezEC2PbJTWui3j6zVtE7TV_mdGyuJYgaipSHaYyRT2yKbNWtMKiAsIbHBHFq9QzshgngwqSho1uJkbKFIFsBRSwaglGbLaY9EnqrPysZqnCWaz8u-XPc87x1NS_CZyzbFXEsuVYE5i6sR270tGuHc1IbaeQAHRajFmLsCZUbkO2YxAY1EF33zxonEzn6bdi32V2hHMw90-gYiK6aHmm5bxMp-Md3lF9xVSqC1CfxsLUiyLA"/>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Перец Ласточка</h3>
+<p class="text-on-surface-variant text-sm mb-4">Для фаршировки и гриля</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">160 ₽</span>
+<span class="text-outline text-xs">за 500г</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-lg p-4 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 hover:-translate-y-1 lg:col-span-1">
+<div class="relative aspect-square rounded-DEFAULT overflow-hidden mb-4 bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Fresh corn on the cob with husks partially removed, bright natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQXAvcJW3xaAagda6A3tQyy84v4nJE_WDkAu7TVIIj8zerQO1F7Kx3Cj1_nY5Oq155o4nmW01LaGWJ4hmbPQaRgag6QAIQvb2Bp8ekJcaypqf0gHH1SH_FZhSpZG9BmET8m7SMJU2OuUNdyGurcsbGXIOPBkySggCZdiN3q05z8MknkAoZhLvdtkZLBYWGAwNAQyl7AYXUaE3lJhwsHbz0PZafooyXx6GbznU422UhA2tDp4enY-9mpFO71IYWKeIKf99bRkrijA"/>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-xl font-bold text-on-surface">Кукуруза Сладкая</h3>
+<p class="text-on-surface-variant text-sm mb-4">Молочной спелости</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-secondary text-2xl font-bold">95 ₽</span>
+<span class="text-outline text-xs">за початок</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-20 flex justify-center">
+<button class="px-12 py-4 bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-bold rounded-full transition-all hover:scale-105 active:scale-95">
+                Показать ещё 12 товаров
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 bg-stone-50/90 dark:bg-stone-900/90 backdrop-blur-2xl rounded-t-[2.5rem] shadow-[0_-4px_40px_0_rgba(0,0,0,0.06)]">
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">home_max</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-green-100 dark:bg-green-900/40 text-green-900 dark:text-green-100 rounded-full px-5 py-2 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">search</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Browse</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Orders</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-green-700 dark:hover:text-green-300 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Profile</span>
+</div>
+</nav>
+</body></html>
